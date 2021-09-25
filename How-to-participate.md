@@ -29,7 +29,7 @@ You can put the directory wherever you like, it doesn't matter.
 ## 4. Find the coordinates
 By comparing with the Click on the exact location (the middle blue dot  in your map screenshot. By clicking on the map, the coordinates (in the right format) will be added to your clipboard.
 
-## 5. Add the location in the `marker `file
+## 5. Add the location in the `marker` file
 1. Assign your location to one of the compound, see the screenshot column (I chose to use the first word of each compound, in lowercase). Do not worry, it doesn't really matter at the moment that is in the right boundaries...
 2. Go the last added line (bigger number for that compound in the screenshot column), and insert a new line with the following values
    * `poster` in the first column
