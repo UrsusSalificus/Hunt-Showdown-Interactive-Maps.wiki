@@ -37,7 +37,7 @@ By comparing with the Click on the exact location (the middle blue dot  in your 
    * chose whether the poster is `inside` (you need to use a door to get to it), `outside` (you don't need to use a door to get to it...) or `underground` in the third column. This is entirely subjective, find what suits most...
    * add the name of the screenshot of the poster you took in the fourth column, please follow the syntax (see other names in the same column)
 
-## 6. Put the poster screenshot in the `screenshot` directory of the right map
+## 6. Put the poster screenshot in the `screenshots` directory of the right map
 1. In the same directory you chose on step 3., go in `images`, then `screenshots`
 2. Put your poster screenshot here
 3. Make sure it has the same name than what you wrote on step 5. (watch out for the extension)!
